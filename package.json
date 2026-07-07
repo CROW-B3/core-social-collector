@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@antfu/eslint-config": "^6.7.1",
-    "@cloudflare/workers-types": "^4.20240124.0",
+    "@cloudflare/workers-types": "^5.20260707.1",
     "@hono/swagger-ui": "^0.5.2",
     "@hono/zod-openapi": "^1.1.5",
     "drizzle-orm": "^0.45.1",
